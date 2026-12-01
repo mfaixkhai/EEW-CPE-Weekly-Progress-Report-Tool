@@ -1,5 +1,7 @@
 # JET Progress Checker
 
+WEB APP Live at https://mfaixkhai.github.io/EEW-CPE-Weekly-Progress-Report-Tool/
+
 Installable web app (PWA) for checking JET report progress:
 
 - **Single Can**: progress per item and pipe (Cutting, Marking, Forming, Welding, Calibration, Expander, NDT, Final Control).
