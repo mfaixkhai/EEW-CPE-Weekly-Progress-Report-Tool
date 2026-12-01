@@ -9,17 +9,10 @@ Installable web app (PWA) for checking JET report progress:
 
 The .xlsx file is read on the device and never uploaded anywhere. After the first visit the app works offline.
 
-## Hosting (GitHub Pages)
-
-1. Repo **Settings → Pages**.
-2. Source: **Deploy from a branch**, pick the branch and `/ (root)`, then Save.
-3. Open the URL shown there, e.g. `https://<user>.github.io/EEW-CPE-Weekly-Progress-Report-Tool/`.
-
-Any static host works (Netlify, Cloudflare Pages, an internal web server). It must be served over HTTPS for install and offline support.
 
 ## Install
 
-- **Android / Chrome / Edge**: tap **Install app** in the page, or browser menu → *Install app* / *Add to Home screen*.
+- **Android / Chrome / Edge**: tap  browser menu →  *Add to Home screen*.
 - **iPhone / iPad (Safari)**: Share → *Add to Home Screen*.
 - On desktop Chrome/Edge, the installed app can open `.xlsx` files directly (right click → Open with).
 
